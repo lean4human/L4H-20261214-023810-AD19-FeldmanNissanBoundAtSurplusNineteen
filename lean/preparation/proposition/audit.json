@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Seven is the first required count. The six-agent market supplies the paper's base case.",
+      "clause": "agent-count",
+      "conclusion": "The instance must exist for each admissible agent count.",
+      "definitions": "Fin n labels the n agents in each market.",
+      "dependencies": "Only the basic natural-number order and the finite index type are used here.",
+      "hypotheses": "Because n is a natural number, 6 < n is equivalent to 7 ≤ n. With exactly n + 19 goods, the first admissible market therefore has seven agents and 7 + 19 = 26 goods.",
+      "nonvacuity": "The admissible counts include every natural number from seven onward.",
+      "quantifiers": "The universal natural-number quantifier with the strict guard ranges over exactly the integers greater than six.",
+      "scope_and_credit": "The strict agent-count range is the open transfer identified by Wu, Hou, and Dong on page 7.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At seven agents there are exactly twenty-six goods. Zero entries are excluded.",
+      "clause": "positive-real-profile",
+      "conclusion": "The witness has exactly the required dimensions and satisfies the pointwise positivity condition.",
+      "definitions": "The two finite index types describe a real matrix whose goods dimension is n plus nineteen.",
+      "dependencies": "The target uses natural addition, Fin and the ordered field of real numbers.",
+      "hypotheses": "All singleton weights are strictly positive.",
+      "nonvacuity": "The type of positive profiles is inhabited by the all-ones profile. The score restriction is a further requirement.",
+      "quantifiers": "There is one profile for each admissible count. The positivity condition ranges over every agent and every good.",
+      "scope_and_credit": "Section 5.2 states the weaker real-profile result with the same fixed surplus. The frozen target uses that setup for its endpoint question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty sum is zero and singleton values are the corresponding entries of the profile.",
+      "clause": "additive-bundle-value",
+      "conclusion": "The constructed valuations are additive and their values agree with the frozen bundle formula.",
+      "definitions": "The finite sum adds the given agent's weights for all goods in the subset.",
+      "dependencies": "The definition uses finite sums over real-valued functions.",
+      "hypotheses": "The sum uses the same profile whose entries are required to be positive.",
+      "nonvacuity": "Both empty and nonempty subsets are present.",
+      "quantifiers": "Value is defined for each agent and each finite subset of goods.",
+      "scope_and_credit": "This is the positive additive model in the paper's preliminaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An agent outside the image has an empty bundle. A constant owner function is a valid allocation.",
+      "clause": "complete-allocation",
+      "conclusion": "Owner functions and complete labelled partitions with possible empty bundles encode the same allocations.",
+      "definitions": "Every good has exactly one image under the owner function, and the indexed fibers give the labelled partition.",
+      "dependencies": "The construction uses the finite universe of goods and a filter by equality of owners.",
+      "hypotheses": "The owner function is total on all the goods.",
+      "nonvacuity": "There are finitely many allocations and at least one, since there is an agent to choose as an owner.",
+      "quantifiers": "For each owner function and each agent, the definition takes the whole fiber of that agent.",
+      "scope_and_credit": "The completeness and empty-bundle convention agree with the paper's preliminaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pools of size zero or one have share zero. With two or more goods, positivity gives a split with two positive values.",
+      "clause": "two-way-benchmark",
+      "conclusion": "The supremum is the two-way maximin share, since its index type is finite and inhabited.",
+      "definitions": "A subset and its relative complement are the two parts. The smaller value is maximized over all such splits.",
+      "dependencies": "Finite subsets, relative complement, finite sums, and the supremum of a finite nonempty real-valued family suffice.",
+      "hypotheses": "The subset subtype enforces that the first part lies in the pool.",
+      "nonvacuity": "The empty subset is always an available index.",
+      "quantifiers": "For each agent and pool the supremum ranges over every subset of that pool.",
+      "scope_and_credit": "The two-part construction agrees with the definition in the paper's preliminaries.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty bundle contributes no goods to the union. Self pairs are subsequently assigned the neutral score.",
+      "clause": "pair-pool",
+      "conclusion": "The share for an ordered pair uses the first agent's valuation on the pair pool.",
+      "definitions": "The pool is the union of the two bundles and the benchmark is evaluated by agent i.",
+      "dependencies": "The definition uses the frozen bundle and benchmark constructions and finite union.",
+      "hypotheses": "The bundles come from the same owner function.",
+      "nonvacuity": "There are distinct agent indices at every admitted count.",
+      "quantifiers": "The share is formed for each allocation and pair of agent indices within the score.",
+      "scope_and_credit": "The paper's definition of approximate PMMS evaluates each ordered pair in this way.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A self pair or a zero share contributes one. If the eligible-pair set is empty, the score is one.",
+      "clause": "allocation-score",
+      "conclusion": "The finite minimum equals the largest approximation factor in the unit interval satisfied by this allocation.",
+      "definitions": "Each eligible pair contributes its utility divided by its share, capped at one.",
+      "dependencies": "The definition uses the pair benchmark, real division and finite infima.",
+      "hypotheses": "The benchmark is nonnegative, so a nonzero share is positive on these profiles.",
+      "nonvacuity": "Each Fin n is inhabited and all pair scores are defined. A pool of at least two goods can give an eligible ordered pair.",
+      "quantifiers": "The two finite infima cover all ordered agent pairs, assigning neutral values where the manuscript omits a constraint.",
+      "scope_and_credit": "This score expresses the ordered alpha-PMMS inequalities of Definition 1 with the paper's unit cap.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at the endpoint is allowed. The six-agent base falls outside the universal range.",
+      "clause": "optimal-score-endpoint",
+      "conclusion": "The best complete allocation must have score at most the Feldman–Nissan endpoint.",
+      "definitions": "The supremum over the finite inhabited allocation space is the optimal score. The right side is the exact real radical.",
+      "dependencies": "This clause uses the previously defined score, the finite allocation space and real square root.",
+      "hypotheses": "Use the specified positive real profile and the frozen score on complete allocations.",
+      "nonvacuity": "At least one allocation exists and the exact endpoint is strictly between zero and one.",
+      "quantifiers": "The allocation maximum is taken for the same single profile selected for the given count.",
+      "scope_and_credit": "Feldman and Nissan supply the six-agent base bound. Wu, Hou, and Dong pose the extension on page 7 and prove a weaker fixed-surplus upper bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "49b8ae99e36e66227b038f95872d7455f589a222fd8927fd44dcf0317c86422d",
+  "repository": "lean4human/L4H-20261214-023810-AD19-FeldmanNissanBoundAtSurplusNineteen",
+  "reviewer_operation": "site-review-dd9z1q1ohXH7qE-ZBQELbSFrxoMRhVwsmbvojFiTuS0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement, assumptions and Lean fragments cover the strict count guard, witness type and positivity, additive bundle values, complete allocation, pair pool, two-way benchmark, neutral and capped ordered comparisons, and the optimum versus the exact radical. The page 7 open sentence is read with section 5.1 and the exact-surplus real clause of Corollary 2. Appendix C.4 gives the guard for both base row types. Its certified bound is strictly above the target endpoint. The integer-infimum paragraph is a consequence of a real witness by fixed-size continuity and scaling, so it places no additional condition on the Lean witness.",
+  "source_digest": "ec4a05fdabeb2e3543977d2ee8e0437c694e6e8728c4964c4f401eb9d36d9950",
+  "target_id": "proposition"
+}
