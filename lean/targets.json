@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-023810-AD19-FeldmanNissanBoundAtSurplusNineteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e55bc07ce90e127d2889b85894b0fd033913ef7153b2a1948e3f43bdde729a3a",
+      "source": {
+        "revision": "03caeb5ed8797ab2cfdd2c35f16ddaf2d4410471",
+        "path": "README.md",
+        "sha256": "ec4a05fdabeb2e3543977d2ee8e0437c694e6e8728c4964c4f401eb9d36d9950",
+        "authors": [
+          "Haoyu Wu",
+          "Zhe Hou",
+          "Jin Song Dong"
+        ],
+        "locator": "PDF p. 7, paragraph after Corollary 2 in §5.2. Fixed-surplus setup in §5.1, p. 6.",
+        "prior_credit": "Michal Feldman and Yael Nissan established the six-agent, twenty-five-good base bound in Theorem 5.2 of arXiv:2612.06515v1. Wu, Hou, and Dong give a weaker bound at the same surplus in Corollary 2 and pose the endpoint transfer question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n>6$, does there exist a strictly positive real additive valuation profile $w$ for $n$ agents and exactly $m=n+19$ indivisible goods such that its optimal pairwise maximin share (PMMS) approximation score satisfies\n$$\n\\rho(w)\\le q_{\\mathrm{FN}}=\\frac{\\sqrt{79}-5}{4}\\,?\n$$",
+          "title": "The Feldman–Nissan bound at surplus nineteen",
+          "value": "Formalizing the transfer specifies the market sizes, the positivity and number system of the weights, and the bound on the best complete allocation."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>6$，是否存在一个由 $n$ 名参与者和恰好 $m=n+19$ 件不可分物品组成的严格正实数加性估值实例 $w$，使其最优成对极大极小份额（PMMS）近似得分满足\n$$\n\\rho(w)\\le q_{\\mathrm{FN}}=\\frac{\\sqrt{79}-5}{4}\\,?\n$$",
+          "title": "物品余量为十九时的 Feldman–Nissan 上界",
+          "value": "形式化固定物品余量的转移问题，明确参与者和物品数量、权重的正性及数域，以及最优完整分配的得分上界。"
+        }
+      }
+    }
+  }
 }
